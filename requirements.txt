@@ -1,0 +1,15 @@
+langchain>=0.2.0
+langchain-community>=0.2.0
+langchain-huggingface
+langgraph
+chromadb
+gradio
+pymupdf
+python-docx
+ollama
+newspaper3k
+lxml-html-clean
+pillow
+fastprogress
+transformers
+torch
